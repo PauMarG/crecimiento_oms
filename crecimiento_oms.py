@@ -5,7 +5,7 @@ Date: Agosto 2025
 Version: 1.9
 
 Descripction:
-    Este script permite ingresar datos de altura y peso de niños/as de 0 a 5 años,
+    Este script permite ingresar datos de altura y peso de un niño o niña de 0 a 5 años,
     compararlos con tablas de percentiles de la OMS y generar gráficos que muestran
     la posición de cada niño/a respecto a la población de referencia.
 
